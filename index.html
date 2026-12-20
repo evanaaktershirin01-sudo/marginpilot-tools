@@ -158,11 +158,29 @@ body{background:linear-gradient(180deg,#f7faff 0%,#f2f7fb 100%)}
 @keyframes descriptionRise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.hero-line,.hero-description{animation:none!important;opacity:1;transform:none;filter:none}}
 
-</style>
+
+/* Playful floating bubbles and a friendly calculator mascot */
+.hero{isolation:isolate}
+.hero-bubbles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.hero-bubble{position:absolute;display:block;border-radius:50%;border:1px solid #c9fff080;background:radial-gradient(circle at 32% 28%,#ffffff72,#23d5bd20 55%,#23d5bd08);box-shadow:inset 0 0 18px #ffffff18,0 8px 25px #061b2b18;animation:bubbleDrift 11s ease-in-out infinite}
+.hero-bubble.b1{width:74px;height:74px;left:7%;top:17%;animation-duration:12s}
+.hero-bubble.b2{width:30px;height:30px;left:43%;top:18%;animation-delay:-3s;animation-duration:8s}
+.hero-bubble.b3{width:48px;height:48px;left:48%;bottom:13%;animation-delay:-5s;animation-duration:13s}
+.hero-bubble.b4{width:22px;height:22px;right:7%;top:48%;background:#d7ff7040;border-color:#d7ff70a0;animation-delay:-2s}
+.hero-bubble.b5{width:16px;height:16px;right:38%;bottom:12%;background:#ffffff30;animation-delay:-7s}
+.hero-bubble.b6{width:95px;height:95px;right:4%;top:9%;border-color:#d7ff7040;animation-delay:-4s;animation-duration:15s}
+.mascot{position:absolute;z-index:2;right:4.5%;top:14%;width:78px;height:88px;pointer-events:none;filter:drop-shadow(0 9px 14px #061b2b44);animation:mascotBob 4.2s ease-in-out infinite}
+.mascot svg{width:100%;height:100%;overflow:visible}
+.mascot .mascot-spark{position:absolute;right:-9px;top:-8px;color:#d7ff70;font-size:20px;animation:sparkTwinkle 1.8s ease-in-out infinite}
+@keyframes bubbleDrift{0%,100%{transform:translate3d(0,0,0) scale(1)}35%{transform:translate3d(13px,-20px,0) scale(1.06)}68%{transform:translate3d(-9px,12px,0) scale(.96)}}
+@keyframes mascotBob{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-13px) rotate(5deg)}}
+@media(max-width:760px){.mascot{width:56px;height:64px;right:5%;top:8%;opacity:.88}.hero-bubble.b1{left:2%}.hero-bubble.b3{left:78%;bottom:34%}}
+@media(prefers-reduced-motion:reduce){.hero-bubble,.mascot{animation:none!important}}
+\n</style>
 </head>
 <body>
 <header><div class="nav"><a class="brand" href="#" aria-label="Sellarith Tools home"><span class="brand-mark logo-orbit" aria-hidden="true"><span class="logo-orbit-ring"></span><svg class="logo-symbol" viewBox="0 0 48 48" width="34" height="34" fill="none"><path d="M34 13c-2.8-3-6.2-4.5-10.4-4.5-7.1 0-12.1 3.7-12.1 9 0 5.2 4.1 7.1 12.3 8.6 6.2 1.1 9.5 2.1 9.5 5.7 0 3.9-4.1 6.7-10 6.7-5.1 0-9.1-2-12-5.6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M31 7h8v8" stroke="#D7FF70" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="37" cy="36" r="3" fill="#D7FF70"/></svg><span class="logo-orbit-dot"></span><span class="logo-spark">✦</span></span><span class="brand-name">Sellarith<span> Tools</span><small>SMART SELLING. CLEAR NUMBERS.</small></span></a><nav><a href="#tools">Free tools</a><a href="#how">How it works</a><a href="how-to-calculate-profit-margin.html">Selling Guide</a><a href="about.html">About</a><a href="#contact">Contact</a></nav></div></header>
-<section class="hero"><div class="hero-inner"><div class="hero-copy">
+<section class="hero"><div class="hero-bubbles" aria-hidden="true"><i class="hero-bubble b1"></i><i class="hero-bubble b2"></i><i class="hero-bubble b3"></i><i class="hero-bubble b4"></i><i class="hero-bubble b5"></i><i class="hero-bubble b6"></i></div><div class="mascot" aria-hidden="true"><svg viewBox="0 0 90 100" fill="none"><path d="M19 22Q19 12 29 12H62Q72 12 72 22V76Q72 86 62 86H29Q19 86 19 76V22Z" fill="#D7FF70" stroke="#F5FFF9" stroke-width="4"/><rect x="27" y="21" width="37" height="18" rx="6" fill="#123E58"/><circle cx="38" cy="30" r="2.7" fill="#D7FF70"/><circle cx="54" cy="30" r="2.7" fill="#D7FF70"/><path d="M39 34Q46 40 53 34" stroke="#D7FF70" stroke-width="2" stroke-linecap="round"/><g fill="#087F78"><rect x="28" y="48" width="9" height="8" rx="2"/><rect x="41" y="48" width="9" height="8" rx="2"/><rect x="54" y="48" width="9" height="8" rx="2"/><rect x="28" y="61" width="9" height="8" rx="2"/><rect x="41" y="61" width="9" height="8" rx="2"/><rect x="54" y="61" width="9" height="8" rx="2"/></g><path d="M13 48L5 43M77 48L85 43" stroke="#F5FFF9" stroke-width="3" stroke-linecap="round"/><path d="M34 88L30 95M57 88L61 95" stroke="#F5FFF9" stroke-width="3" stroke-linecap="round"/></svg><span class="mascot-spark">✦</span></div><div class="hero-inner"><div class="hero-copy">
 <div class="eyebrow">✦ Free tools for smarter selling</div>
 <h1 class="hero-title"><span class="hero-line line-one">Know your numbers.</span><span class="hero-line line-two">Grow your business.</span></h1>
 <p class="hero-description">Make confident business decisions with practical, easy-to-use calculators. Plan your prices, understand your costs and keep a clearer view of your profit — all in one place.</p>
