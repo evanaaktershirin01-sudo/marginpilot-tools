@@ -208,6 +208,12 @@ footer{position:relative;overflow:hidden;isolation:isolate}
 @media(max-width:760px){.footer-mascot{right:18px;top:8px;width:48px;height:48px;font-size:25px}.footer-playground .fb:nth-child(1){left:2%}.footer-playground .fb:nth-child(4){right:1%}}
 @media(prefers-reduced-motion:reduce){.footer-playground .fb,.footer-mascot{animation:none!important}}
 
+
+/* Hero headline: each line arrives one after another and stays still */
+.hero-line.line-one{animation:headlineFromLeft 1.15s cubic-bezier(.2,.8,.2,1) .15s both!important}
+.hero-line.line-two{animation:headlineFromRight 1.15s cubic-bezier(.2,.8,.2,1) 1.35s both!important}
+@media(prefers-reduced-motion:reduce){.hero-line.line-one,.hero-line.line-two{animation:none!important;opacity:1;transform:none;filter:none}}
+
 </style>
 </head>
 <body>
