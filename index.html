@@ -144,11 +144,31 @@ body{background:linear-gradient(180deg,#f7faff 0%,#f2f7fb 100%)}
 .card:hover,.tool:hover{transition:transform .35s ease,box-shadow .35s ease}
 @media(prefers-reduced-motion:reduce){.float-gentle,.hero h1,.hero .eyebrow,.snapshot,.section-head h2{animation:none!important;will-change:auto}}
 
+
+/* Hero headline enters from opposite sides, then gently floats */
+.hero-copy{position:relative;z-index:2}
+.hero-title{display:flex;flex-direction:column;gap:3px;overflow:visible}
+.hero-line{display:block;width:fit-content;max-width:100%;opacity:0;will-change:transform,opacity}
+.hero-line.line-one{animation:headlineFromLeft 1.15s cubic-bezier(.2,.8,.2,1) .12s forwards,headlineFloat 7s ease-in-out 1.4s infinite}
+.hero-line.line-two{animation:headlineFromRight 1.2s cubic-bezier(.2,.8,.2,1) .35s forwards,headlineFloat 7.5s ease-in-out 1.7s infinite}
+.hero-description{animation:descriptionRise 1s ease-out .8s both}
+@keyframes headlineFromLeft{0%{opacity:0;transform:translateX(-95px) skewX(-5deg);filter:blur(5px)}75%{opacity:1;transform:translateX(7px) skewX(0);filter:blur(0)}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
+@keyframes headlineFromRight{0%{opacity:0;transform:translateX(95px) skewX(5deg);filter:blur(5px)}75%{opacity:1;transform:translateX(-7px) skewX(0);filter:blur(0)}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
+@keyframes headlineFloat{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes descriptionRise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.hero-line,.hero-description{animation:none!important;opacity:1;transform:none;filter:none}}
+
 </style>
 </head>
 <body>
 <header><div class="nav"><a class="brand" href="#" aria-label="Sellarith Tools home"><span class="brand-mark logo-orbit" aria-hidden="true"><span class="logo-orbit-ring"></span><svg class="logo-symbol" viewBox="0 0 48 48" width="34" height="34" fill="none"><path d="M34 13c-2.8-3-6.2-4.5-10.4-4.5-7.1 0-12.1 3.7-12.1 9 0 5.2 4.1 7.1 12.3 8.6 6.2 1.1 9.5 2.1 9.5 5.7 0 3.9-4.1 6.7-10 6.7-5.1 0-9.1-2-12-5.6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M31 7h8v8" stroke="#D7FF70" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="37" cy="36" r="3" fill="#D7FF70"/></svg><span class="logo-orbit-dot"></span><span class="logo-spark">✦</span></span><span class="brand-name">Sellarith<span> Tools</span><small>SMART SELLING. CLEAR NUMBERS.</small></span></a><nav><a href="#tools">Free tools</a><a href="#how">How it works</a><a href="how-to-calculate-profit-margin.html">Selling Guide</a><a href="about.html">About</a><a href="#contact">Contact</a></nav></div></header>
-<section class="hero"><div class="hero-inner"><div><div class="eyebrow">Free tools for smarter selling</div><h1>Know your numbers.<br>Grow your business.</h1><p>Make confident business decisions with practical, easy-to-use calculators. Plan your prices, understand your costs and keep a clearer view of your profit — all in one place.</p><a class="cta" href="#tools">Explore free tools →</a><div class="trust">✦ 100% free to use &nbsp; · &nbsp; No sign-up needed &nbsp; · &nbsp; Mobile friendly</div></div>
+<section class="hero"><div class="hero-inner"><div class="hero-copy">
+<div class="eyebrow">✦ Free tools for smarter selling</div>
+<h1 class="hero-title"><span class="hero-line line-one">Know your numbers.</span><span class="hero-line line-two">Grow your business.</span></h1>
+<p class="hero-description">Make confident business decisions with practical, easy-to-use calculators. Plan your prices, understand your costs and keep a clearer view of your profit — all in one place.</p>
+<a class="cta" href="#tools">Explore free tools →</a>
+<div class="trust">✦ 100% free to use &nbsp; · &nbsp; No sign-up needed &nbsp; · &nbsp; Mobile friendly</div>
+</div>
 <div class="snapshot"><h3>Your quick business snapshot</h3><div class="stat"><span>Product cost</span><strong>$12.00</strong></div><div class="stat"><span>Selling price</span><strong>$25.00</strong></div><div class="stat total"><span>Estimated profit</span><strong>$13.00</strong></div><div class="stat"><span>Profit margin</span><strong>52%</strong></div><p class="note">Illustrative example only. Use the calculators below for your own figures.</p></div></div></section>
 <main>
 <section id="tools"><div class="section-head"><h2>Free tools for everyday selling</h2><p>Start with a number you need to know. Enter your figures and get a clear result instantly.</p></div>
