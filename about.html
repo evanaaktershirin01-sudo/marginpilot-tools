@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about MarginPilot Tools, a collection of simple online calculators that help sellers estimate pricing, profit, discounts, shipping weight and inventory value.">
+  <title>About Us | MarginPilot Tools</title>
+  <style>
+    :root { --navy:#10243a; --green:#15966b; --ink:#263548; --muted:#64748b; --bg:#f5f8fb; --line:#e3eaf0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+    header { background:var(--navy); color:#fff; padding:22px 20px; }
+    .nav { max-width:960px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .brand { font-size:21px; font-weight:700; letter-spacing:.2px; }
+    .nav a { color:#dce8f2; text-decoration:none; font-size:14px; }
+    main { max-width:900px; margin:42px auto; padding:0 18px; }
+    .hero, .section { background:#fff; border:1px solid var(--line); border-radius:16px; padding:30px; margin-bottom:20px; box-shadow:0 5px 20px rgba(16,36,58,.04); }
+    .eyebrow { color:var(--green); font-weight:700; text-transform:uppercase; letter-spacing:1.2px; font-size:12px; }
+    h1 { color:var(--navy); font-size:clamp(30px,5vw,42px); line-height:1.2; margin:8px 0 14px; }
+    h2 { color:var(--navy); font-size:22px; margin:0 0 12px; }
+    p { margin:0 0 13px; }
+    p:last-child { margin-bottom:0; }
+    .tagline { color:var(--muted); font-size:18px; }
+    .tools { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:18px; }
+    .tool { background:#f7fafc; border:1px solid var(--line); border-radius:12px; padding:15px; }
+    .tool strong { display:block; color:var(--navy); margin-bottom:4px; }
+    .note { border-left:4px solid var(--green); padding:12px 16px; background:#f1fbf6; border-radius:6px; }
+    a { color:var(--green); }
+    footer { text-align:center; color:var(--muted); padding:20px; font-size:13px; }
+    footer a { margin:0 8px; text-decoration:none; }
+    @media(max-width:600px) { main { margin:22px auto; } .hero,.section { padding:22px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">MarginPilot Tools</div>
+      <a href="index.html">← Back to Home</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">About us</div>
+      <h1>Clear numbers for smarter selling.</h1>
+      <p class="tagline">Simple online calculators to help make everyday selling and business calculations easier.</p>
+      <p>MarginPilot Tools is a free online resource designed for online sellers, small business owners, and anyone who wants a quick way to estimate common business numbers. Our goal is to make useful calculations easier to understand and more convenient to do.</p>
+    </section>
+
+    <section class="section">
+      <h2>What you can do here</h2>
+      <p>Our calculators cover several practical tasks, including:</p>
+      <div class="tools">
+        <div class="tool"><strong>Profit Margin</strong>Estimate profit and margin from selling price and cost.</div>
+        <div class="tool"><strong>Product Pricing</strong>Work out a selling price using your costs and target margin.</div>
+        <div class="tool"><strong>Shipping Weight</strong>Estimate volumetric shipping weight from package dimensions.</div>
+        <div class="tool"><strong>Break-even</strong>Estimate the sales needed to cover fixed and variable costs.</div>
+        <div class="tool"><strong>Discounts</strong>Calculate a discounted price and the amount saved.</div>
+        <div class="tool"><strong>Percentages</strong>Find a percentage of a number or compare percentage values.</div>
+        <div class="tool"><strong>Inventory Value</strong>Estimate the value of stock using quantity and unit cost.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Our approach</h2>
+      <p>We believe helpful tools should be straightforward. We aim to keep the calculators easy to use, present results clearly, and make the website accessible on desktop and mobile devices.</p>
+      <p>Where possible, calculations run directly in your browser. You can enter the numbers relevant to your situation and review the estimate before making a business decision.</p>
+    </section>
+
+    <section class="section">
+      <h2>Important information</h2>
+      <p>Results are estimates based on the information entered. They may not include every fee, tax, carrier rule, or business expense that applies to your situation. Always verify important figures independently before relying on them.</p>
+      <p class="note">MarginPilot Tools provides general informational calculators only. It does not provide financial, accounting, tax, legal, or professional business advice.</p>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <p>Have a question, found an issue, or have an idea for a useful calculator? We welcome your feedback.</p>
+      <p>Email: <a href="mailto:evanaaktershirin01@gmail.com">evanaaktershirin01@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> MarginPilot Tools</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
