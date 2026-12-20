@@ -1,21 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/privacy.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/terms.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/about.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/privacy.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/terms.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/disclaimer.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/how-to-calculate-profit-margin.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://evanaaktershirin01-sudo.github.io/marginpilot-tools/how-to-calculate-product-selling-price.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
