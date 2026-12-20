@@ -20,10 +20,69 @@ main{max-width:1180px;margin:auto;padding:70px 24px}.section-head{text-align:cen
 #about{padding:65px 0 20px}footer{background:#241936;color:#e7ddec;padding:40px 24px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;align-items:center}.foot strong{font-size:18px;color:white}.foot a{color:#ffc1b5;margin-right:16px;text-decoration:none;font-size:13px;font-weight:650}.foot a:hover{color:white}.foot small{color:#c1b4cb;font-size:12px}
 @media(max-width:760px){.hero-inner{grid-template-columns:1fr;gap:32px}.cards{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{padding:58px 20px}.hero h1{letter-spacing:-1.6px}.snapshot{transform:none}.nav{align-items:flex-start;flex-direction:column;padding:12px 18px}nav{gap:13px}.nav nav a{font-size:12px}main{padding:52px 18px}.cards{gap:12px}.card{padding:18px}.foot{display:block}.foot>div{margin-bottom:18px}}
 @media(max-width:430px){.cards{grid-template-columns:1fr}.hero h1{font-size:39px}.brand{font-size:18px}}
+
+/* MarginPilot visual refresh — distinct teal, ink and lime identity */
+:root{--navy:#102a43;--ink:#203548;--muted:#64788b;--mint:#20b7a5;--mint-dark:#087f78;--gold:#c9f36a;--pale:#eaf8f5;--line:#dce9e8;--white:#fff;--paper:#f5f9f8}
+body{background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{background:#f8fcfbf2;border-bottom:1px solid #dce9e8;box-shadow:0 5px 22px #102a4308}
+.nav{max-width:1240px;padding-top:15px;padding-bottom:15px}
+.brand{gap:13px;color:#102a43;font-size:21px}
+.brand-mark{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#087f78,#102a43);color:#fff;box-shadow:0 8px 20px #087f7838}
+.brand-mark:after{display:none}
+.brand-name span{color:#087f78}
+.brand-name small{color:#8294a1;letter-spacing:2px}
+nav a{color:#496174;font-weight:750}
+nav a:hover{color:#087f78}
+.hero{background:radial-gradient(ellipse at 83% 15%,#1db9a54d 0,transparent 34%),radial-gradient(ellipse at 4% 95%,#c9f36a20 0,transparent 35%),linear-gradient(125deg,#102a43 0%,#143e52 58%,#087f78 100%);padding:92px 24px 88px}
+.hero:before{width:500px;height:500px;border:1px solid #c9f36a35;right:-170px;bottom:-330px;box-shadow:0 0 0 38px #c9f36a0d,0 0 0 78px #c9f36a09}
+.hero:after{content:"";position:absolute;left:50%;top:0;width:1px;height:100%;background:linear-gradient(transparent,#ffffff18,transparent)}
+.hero-inner{max-width:1240px;gap:65px}
+.eyebrow{color:#d9f5a2;background:#ffffff12;border:1px solid #c9f36a45;letter-spacing:1.6px}
+.eyebrow:before{background:#c9f36a;box-shadow:0 0 0 4px #c9f36a25}
+.hero h1{font-size:clamp(40px,5.2vw,68px);letter-spacing:-2.8px}
+.hero p{color:#d7e7e9;font-size:17px}
+.cta{background:#c9f36a;color:#102a43;border-radius:13px;box-shadow:0 10px 28px #061b2b55}
+.cta:hover{background:#dcff8e}
+.trust{color:#c5d9dd}
+.snapshot{border:1px solid #d8ebe7;border-radius:24px;background:linear-gradient(145deg,#ffffff,#eff9f5);box-shadow:0 28px 70px #061b2b55;transform:rotate(0deg);position:relative}
+.snapshot:before{content:"LIVE ESTIMATE";display:inline-block;font-size:9px;font-weight:900;letter-spacing:1.5px;color:#087f78;background:#e0f5ed;border-radius:20px;padding:6px 10px;margin-bottom:12px}
+.snapshot h3{color:#102a43;font-size:19px}
+.stat{border-bottom:1px solid #e1ece9;color:#6a7e8e}
+.stat strong{color:#183d52}
+.stat.total strong{color:#087f78}
+.section-head h2{color:#102a43}
+.section-head p{color:#64788b}
+.cards{gap:20px}
+.card,.tool{border:1px solid #dce9e8;border-radius:19px;box-shadow:0 8px 26px #102a4309}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,#087f78,#c9f36a);opacity:0;transition:opacity .2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 34px #102a4318;border-color:#9bd8cb}
+.card:hover:before{opacity:1}
+.card .symbol{background:linear-gradient(145deg,#e0f6ef,#eff8d9);border:1px solid #d4eee4;color:#087f78;border-radius:15px}
+.card h3,.tool h3{color:#102a43}
+.card a{color:#087f78}
+.tool{border-radius:20px;padding:28px}
+.field label{color:#425c70}
+.field input,.field select{border:1px solid #d5e3e3;border-radius:10px;background:#fbfefd}
+.field input:focus,.field select:focus{border-color:#20b7a5;box-shadow:0 0 0 3px #20b7a51c}
+.calc{background:#102a43;color:#fff;border-radius:10px}
+.calc:hover{background:#087f78}
+.result{background:linear-gradient(110deg,#e8f7f2,#f3f9df);border:1px solid #cfe9d9;color:#087268;border-radius:11px}
+.note{color:#748797}
+.how{background:linear-gradient(135deg,#fff,#eef8f4);border:1px solid #dcece5;border-radius:23px}
+.steps>div{background:#fff;border:1px solid #dce9e8;border-radius:15px}
+.steps b{color:#087f78}
+.steps h3{color:#102a43}
+footer{background:#0d2236;color:#d8e5e8;border-top:4px solid #c9f36a}
+.foot strong{color:#fff}
+.foot a{color:#bde9d9}
+.foot a:hover{color:#c9f36a}
+@media(max-width:760px){.hero{padding:62px 20px}.hero-inner{gap:34px}.nav{padding:12px 18px}.hero h1{letter-spacing:-1.8px}}
+
 </style>
 </head>
 <body>
-<header><div class="nav"><a class="brand" href="#" aria-label="MarginPilot Tools home"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-name">MarginPilot<span> Tools</span><small>SMART SELLING. CLEAR NUMBERS.</small></span></a><nav><a href="#tools">Free tools</a><a href="#how">How it works</a><a href="how-to-calculate-profit-margin.html">Selling Guide</a><a href="about.html">About</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="nav"><a class="brand" href="#" aria-label="MarginPilot Tools home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" width="30" height="30" fill="none"><path d="M8 34V14l10 10 6-7 6 7 10-10v20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 10h10v10" stroke="#C9F36A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">MarginPilot<span> Tools</span><small>SMART SELLING. CLEAR NUMBERS.</small></span></a><nav><a href="#tools">Free tools</a><a href="#how">How it works</a><a href="how-to-calculate-profit-margin.html">Selling Guide</a><a href="about.html">About</a><a href="#contact">Contact</a></nav></div></header>
 <section class="hero"><div class="hero-inner"><div><div class="eyebrow">Free tools for smarter selling</div><h1>Know your numbers.<br>Grow your business.</h1><p>Make confident business decisions with practical, easy-to-use calculators. Plan your prices, understand your costs and keep a clearer view of your profit — all in one place.</p><a class="cta" href="#tools">Explore free tools →</a><div class="trust">✦ 100% free to use &nbsp; · &nbsp; No sign-up needed &nbsp; · &nbsp; Mobile friendly</div></div>
 <div class="snapshot"><h3>Your quick business snapshot</h3><div class="stat"><span>Product cost</span><strong>$12.00</strong></div><div class="stat"><span>Selling price</span><strong>$25.00</strong></div><div class="stat total"><span>Estimated profit</span><strong>$13.00</strong></div><div class="stat"><span>Profit margin</span><strong>52%</strong></div><p class="note">Illustrative example only. Use the calculators below for your own figures.</p></div></div></section>
 <main>
