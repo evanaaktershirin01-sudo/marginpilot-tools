@@ -192,20 +192,23 @@ body{background:linear-gradient(180deg,#f7faff 0%,#f2f7fb 100%)}
 @media(max-width:760px){.lower-mascot{width:37px;height:42px;right:12px;bottom:8px}.lower-bubbles i:nth-child(1){left:-18px}.lower-bubbles i:nth-child(3){right:-12px}}
 @media(prefers-reduced-motion:reduce){.lower-bubbles i,.lower-mascot{animation:none!important}}
 \n
-/* Footer playful decoration */
-footer{position:relative;overflow:hidden;isolation:isolate}
+/* Footer playful decoration — stronger, clearly visible bubbles */
+footer{position:relative;overflow:hidden;isolation:isolate;padding-top:64px;padding-bottom:58px}
 .footer-playground{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.footer-playground .fb{position:absolute;display:block;border-radius:50%;border:1px solid #9fffea66;background:radial-gradient(circle at 30% 25%,#ffffff55,#23d5bd16 65%,transparent);animation:footerBubble 9s ease-in-out infinite}
-.footer-playground .fb:nth-child(1){width:68px;height:68px;left:5%;top:18%;animation-delay:-2s}
-.footer-playground .fb:nth-child(2){width:25px;height:25px;left:24%;top:62%;animation-delay:-5s}
-.footer-playground .fb:nth-child(3){width:44px;height:44px;right:24%;top:12%;animation-delay:-3s}
-.footer-playground .fb:nth-child(4){width:86px;height:86px;right:5%;top:35%;animation-delay:-6s}
-.footer-playground .fb:nth-child(5){width:16px;height:16px;right:43%;top:70%;animation-delay:-1s}
-.footer-mascot{position:absolute;right:13%;top:12px;width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#d7ff70,#23d5bd);color:#10263f;display:grid;place-items:center;font-size:31px;box-shadow:0 8px 22px #0003;animation:footerMascot 3.8s ease-in-out infinite;transform-origin:center}
-.foot{position:relative;z-index:1}
-@keyframes footerBubble{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(12px,-17px,0) scale(1.08)}}
+.footer-playground .fb{position:absolute;display:block;border-radius:50%;border:2px solid #70f3d4aa;background:radial-gradient(circle at 30% 25%,#ffffffa8 0%,#40e3c566 42%,#23d5bd20 72%,transparent 100%);box-shadow:inset 0 0 14px #8ffff055,0 0 18px #23d5bd35;animation:footerBubble 7s ease-in-out infinite}
+.footer-playground .fb:nth-child(1){width:76px;height:76px;left:4%;top:12%;animation-delay:-2s}
+.footer-playground .fb:nth-child(2){width:34px;height:34px;left:19%;top:58%;animation-delay:-5s}
+.footer-playground .fb:nth-child(3){width:54px;height:54px;left:39%;top:18%;animation-delay:-3s}
+.footer-playground .fb:nth-child(4){width:94px;height:94px;right:4%;top:24%;animation-delay:-6s}
+.footer-playground .fb:nth-child(5){width:24px;height:24px;right:34%;top:66%;animation-delay:-1s}
+.footer-playground .fb:nth-child(6){width:46px;height:46px;right:18%;top:8%;animation-delay:-4s}
+.footer-playground .fb:nth-child(7){width:20px;height:20px;left:53%;top:68%;animation-delay:-2.5s}
+.footer-playground .fb:nth-child(8){width:62px;height:62px;left:29%;top:67%;animation-delay:-3.5s}
+.footer-mascot{position:absolute;right:13%;top:12px;width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#d7ff70,#23d5bd);color:#10263f;display:grid;place-items:center;font-size:31px;box-shadow:0 8px 22px #0005;animation:footerMascot 3.8s ease-in-out infinite;transform-origin:center;z-index:1}
+.foot{position:relative;z-index:2}
+@keyframes footerBubble{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(15px,-20px,0) scale(1.12)}}
 @keyframes footerMascot{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-10px) rotate(5deg)}}
-@media(max-width:760px){.footer-mascot{right:18px;top:8px;width:48px;height:48px;font-size:25px}.footer-playground .fb:nth-child(1){left:2%}.footer-playground .fb:nth-child(4){right:1%}}
+@media(max-width:760px){footer{padding-top:72px}.footer-mascot{right:18px;top:8px;width:48px;height:48px;font-size:25px}.footer-playground .fb:nth-child(1){left:2%}.footer-playground .fb:nth-child(4){right:1%}.footer-playground .fb:nth-child(3),.footer-playground .fb:nth-child(7){display:none}}
 @media(prefers-reduced-motion:reduce){.footer-playground .fb,.footer-mascot{animation:none!important}}
 
 
@@ -245,7 +248,7 @@ footer{position:relative;overflow:hidden;isolation:isolate}
 <section id="about" style="padding:55px 0 15px"><div class="lower-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="lower-mascot" aria-hidden="true"><svg viewBox="0 0 90 100" fill="none"><path d="M19 22Q19 12 29 12H62Q72 12 72 22V76Q72 86 62 86H29Q19 86 19 76V22Z" fill="#D7FF70" stroke="#20BDA9" stroke-width="4"/><rect x="27" y="21" width="37" height="18" rx="6" fill="#123E58"/><circle cx="38" cy="30" r="2.7" fill="#D7FF70"/><circle cx="54" cy="30" r="2.7" fill="#D7FF70"/><path d="M39 34Q46 40 53 34" stroke="#D7FF70" stroke-width="2" stroke-linecap="round"/><g fill="#087F78"><rect x="28" y="48" width="9" height="8" rx="2"/><rect x="41" y="48" width="9" height="8" rx="2"/><rect x="54" y="48" width="9" height="8" rx="2"/><rect x="28" y="61" width="9" height="8" rx="2"/><rect x="41" y="61" width="9" height="8" rx="2"/><rect x="54" y="61" width="9" height="8" rx="2"/></g></svg></div><div class="section-head"><h2>About Sellarith Tools</h2><p>Sellarith Tools is an independent project creating practical, easy-to-use resources for online sellers and small businesses. Our goal is to make everyday business calculations clearer and more accessible.</p></div></section>
 <section class="how" id="guide"><div class="lower-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="lower-mascot" aria-hidden="true"><svg viewBox="0 0 90 100" fill="none"><path d="M19 22Q19 12 29 12H62Q72 12 72 22V76Q72 86 62 86H29Q19 86 19 76V22Z" fill="#D7FF70" stroke="#20BDA9" stroke-width="4"/><rect x="27" y="21" width="37" height="18" rx="6" fill="#123E58"/><circle cx="38" cy="30" r="2.7" fill="#D7FF70"/><circle cx="54" cy="30" r="2.7" fill="#D7FF70"/><path d="M39 34Q46 40 53 34" stroke="#D7FF70" stroke-width="2" stroke-linecap="round"/><g fill="#087F78"><rect x="28" y="48" width="9" height="8" rx="2"/><rect x="41" y="48" width="9" height="8" rx="2"/><rect x="54" y="48" width="9" height="8" rx="2"/><rect x="28" y="61" width="9" height="8" rx="2"/><rect x="41" y="61" width="9" height="8" rx="2"/><rect x="54" y="61" width="9" height="8" rx="2"/></g></svg></div><div class="section-head"><h2>Learn more about selling and pricing</h2><p>Practical guides to help you understand business numbers and make more informed selling decisions.</p></div><article class="card" style="max-width:720px;margin:0 auto"><div class="symbol">✎</div><h3>How to Calculate Profit Margin for Online Selling</h3><p>Learn the profit margin formula, see a step-by-step example, understand margin vs. markup, and discover which costs to include.</p><a href="how-to-calculate-profit-margin.html">Read the free guide →</a></article><article class="card" style="max-width:720px;margin:18px auto 0"><div class="symbol">$</div><h3>How to Calculate a Product Selling Price</h3><p>Learn the pricing formula, include product and selling costs, and estimate a price using your target profit margin.</p><a href="how-to-calculate-product-selling-price.html">Read the pricing guide →</a></article></section>
 </main>
-<footer><div class="footer-playground" aria-hidden="true"><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i></div><div class="footer-mascot" aria-hidden="true">🧮</div><div class="foot"><div><strong>Sellarith Tools</strong><br><small>Clear numbers for smarter selling.</small></div><div id="contact"><a href="mailto:evanaaktershirin01@gmail.com">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About</a><a href="how-to-calculate-profit-margin.html">Selling guide</a><a href="#tools">Free tools</a></div><small>© <span id="year"></span> Sellarith Tools. Estimates are for informational use only.</small></div></footer>
+<footer><div class="footer-playground" aria-hidden="true"><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i><i class="fb"></i></div><div class="footer-mascot" aria-hidden="true">🧮</div><div class="foot"><div><strong>Sellarith Tools</strong><br><small>Clear numbers for smarter selling.</small></div><div id="contact"><a href="mailto:evanaaktershirin01@gmail.com">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About</a><a href="how-to-calculate-profit-margin.html">Selling guide</a><a href="#tools">Free tools</a></div><small>© <span id="year"></span> Sellarith Tools. Estimates are for informational use only.</small></div></footer>
 <script>
 const num=id=>Number(document.getElementById(id).value);
 const money=n=>'$'+n.toFixed(2);
