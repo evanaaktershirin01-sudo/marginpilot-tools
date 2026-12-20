@@ -129,6 +129,21 @@ body{background:linear-gradient(180deg,#f7faff 0%,#f2f7fb 100%)}
 @keyframes sparkTwinkle{0%,100%{transform:scale(.65) rotate(0);opacity:.5}50%{transform:scale(1.25) rotate(22deg);opacity:1}}
 @media(prefers-reduced-motion:reduce){.brand-mark.logo-orbit,.brand-mark.logo-orbit:before,.brand-mark.logo-orbit:after,.logo-symbol,.logo-orbit-dot,.logo-spark{animation:none!important}}
 
+
+/* Gentle floating motion across the page — slow, calm and readable */
+.float-gentle{animation:gentleUpDown 7.5s ease-in-out infinite;will-change:transform}
+.float-gentle.delay-1{animation-delay:-2.1s}
+.float-gentle.delay-2{animation-delay:-4.2s}
+.hero h1{animation:heroTextFloat 8s ease-in-out infinite}
+.hero .eyebrow{animation:eyebrowFloat 7s ease-in-out infinite}
+.snapshot{animation:floatCard 7s ease-in-out infinite}
+.section-head h2{animation:gentleUpDown 8.5s ease-in-out infinite}
+@keyframes gentleUpDown{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes heroTextFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes eyebrowFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.card:hover,.tool:hover{transition:transform .35s ease,box-shadow .35s ease}
+@media(prefers-reduced-motion:reduce){.float-gentle,.hero h1,.hero .eyebrow,.snapshot,.section-head h2{animation:none!important;will-change:auto}}
+
 </style>
 </head>
 <body>
@@ -175,5 +190,11 @@ if('IntersectionObserver' in window){
  }),{threshold:.12});
  revealItems.forEach(el=>revealObserver.observe(el));
 }else{revealItems.forEach(el=>el.classList.add('is-visible'));}
+
+/* Add staggered slow floating to selected text and decorative labels */
+document.querySelectorAll('.card h3,.tool strong,.trust span,.section-head p').forEach((el,i)=>{
+ el.classList.add('float-gentle','delay-'+(i%3));
+});
+
 </script>
 </body></html>
